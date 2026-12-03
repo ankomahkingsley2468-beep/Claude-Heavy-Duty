@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stylized Kestrel Wing + Downward Arrow Emblem -->
+    <path
+        android:fillColor="#64748B"
+        android:pathData="M54,22 A32,32 0 1,1 53.9,22 Z"
+        android:fillAlpha="0.16" />
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M24,30 L48,46 L48,54 L27,39 Z M27,43 L48,57 L48,63 L31,51 Z" />
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M84,30 L60,46 L60,54 L81,39 Z M81,43 L60,57 L60,63 L77,51 Z" />
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M49,32 L59,32 L59,62 L69,62 L54,81 L39,62 L49,62 Z" />
+</vector>

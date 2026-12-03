@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Heavy Duty</string>
+    <string name="download_channel_name">Media Downloads</string>
+    <string name="download_channel_desc">Progress and completion alerts for active media downloads</string>
+    <string name="playback_channel_name">Audio Playback</string>
+    <string name="playback_channel_desc">Media controls for background audio playback</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="kestrel_downloads" path="downloads/" />
+    <external-files-path name="external_kestrel_downloads" path="Downloads/" />
+    <cache-path name="kestrel_cache" path="temp/" />
+</paths>
